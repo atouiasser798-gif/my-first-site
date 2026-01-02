@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Asser - My First Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #000428, #004e92);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 50px 20px;
+      background: rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #00ffcc;
+      color: black;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #00c9a7;
+    }
+
+    section {
+      padding: 40px 20px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.4);
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>👋 مرحبا بيك</h1>
+    <p>اضغط على الزر بش تعرفني</p>
+    <button onclick="showInfo()">اعرفني</button>
+  </header>
+
+  <section>
+    <p id="info">👇 التعريف بش يطلع هنا</p>
+  </section>
+
+  <footer>
+    © 2026 - Asser
+  </footer>
+
+  <script>
+    function showInfo() {
+      document.getElementById("info").innerHTML =
+        "👨‍💻 أنا آسر، مبرمج تكنولوجيا، وهذا أول موقع ليا 🚀";
+    }
+  </script>
+
+</body>
+</html>
